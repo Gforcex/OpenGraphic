@@ -570,6 +570,7 @@ Graphic Engine &amp; Game Engine open source list！
 * [droplet-render](https://github.com/jaelpark/droplet-render) Volumetric cloud modeling and rendering for Blender.
 * [Mesh-Cloud-Rendering](https://github.com/maajor/Mesh-Cloud-Rendering) Reimplement Sea of Thieves's Cloud in Unity
 * [godot_volumetric_smoke](https://github.com/HungryProton/godot_volumetric_smoke) A tiny experiment to recreate the volumetric smoke for Counter Strike 2 in Godot
+* [webgpu-storm-clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) Volumetric clouds and lightning in WebGPU, with a viewer for the WGSL shaders.
 #### Sky
 * [Dante83/A-Starry-Sky](https://github.com/Dante83/A-Starry-Sky) A Realistic Skybox for A Frame! :D
 * [SkyboxPanoramicShader](https://github.com/Unity-Technologies/SkyboxPanoramicShader) 
