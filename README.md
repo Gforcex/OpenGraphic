@@ -1039,7 +1039,8 @@ Other.....
 * [ezy-slice](https://github.com/DavidArayan/ezy-slice)  :thumbsup:  An open source mesh slicer framework for Unity3D Game Engine. Written in C#.
 * [Unity-Plane-Mesh-Splitter](https://github.com/artnas/Unity-Plane-Mesh-Splitter) Split large meshes in Unity into smaller submeshes
 #### Modeling
-* [Dust3D](https://github.com/huxingyi/dust3d) :thumbsup: a cross-platform 3D modeling software. Auto UV unwrapping, auto rigging with PBR Material support, pose and motion authoring all in one. https://dust3d.org/  
+* [Dust3D](https://github.com/huxingyi/dust3d) :thumbsup: a cross-platform 3D modeling software. Auto UV unwrapping, auto rigging with PBR Material support, pose and motion authoring all in one. https://dust3d.org/
+* [vcglib](https://github.com/cnr-isti-vclab/vcglib) The VCGlib is a C++, templated, no dependency, library for manipulation, processing and cleaning of triangle meshes
 * [meshlab](https://github.com/cnr-isti-vclab/meshlab) MeshLab is mostly based on the mesh processing library VCGlib
 * [Mesh-processing-library](https://github.com/Microsoft/Mesh-processing-library) mesh processing techniques in computer graphics published at ACM SIGGRAPH in 1992–1998  
 * [pmp-library](https://github.com/pmp-library/pmp-library) The Polygon Mesh Processing Library
